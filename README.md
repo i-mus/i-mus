@@ -55,7 +55,7 @@ I believe in understanding how things work under the hood, continuously learning
 ### 🤝 Let's Connect
 
 - 💌 Email: [mushthaqpullat@gmail.com](mailto:mushthaqpullat@gmail.com)
-- 🔗 LinkedIn: [Musthaq P.](https://www.linkedin.com/in/musthaq-p/)
+- 🔗 LinkedIn: <a href="https://www.linkedin.com/in/musthaq-p/" target="_blank" rel="noopener noreferrer">Musthaq P.</a>
 
 ---
 
